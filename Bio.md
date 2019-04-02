@@ -1,6 +1,6 @@
 ![](https://github.com/emccullough1/ux-portfolio/blob/master/me.jpeg?raw=true)
 
-#Emily McCullough
+# Emily McCullough
 
 ### 300 Word Bio
 * loves kids
