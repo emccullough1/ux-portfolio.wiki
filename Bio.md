@@ -1,4 +1,19 @@
 # 300 Word Bio
+* loves kids
+* crafty
+* creative
+* animals
+* volunteer(mission trips)
+* dance
+* music (piano, vocal)
+* likes honest, respectful people
+*
+
+### Awards
+* Central Washington B League Scholar-Athlete award
+* The Presidential Volunteer Service Award, Young Adult Gold
+* Deans list for 5 quarters? (probs doesn't matter)
+
 
 
 # 150 Word Bio
