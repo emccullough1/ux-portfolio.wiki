@@ -11,7 +11,6 @@
 * dance
 * music (piano, vocal)
 * likes honest, respectful people
-*
 
 #### Awards
 * Central Washington B League Scholar-Athlete award
@@ -23,7 +22,7 @@
 ### 150 Word Bio
 
 
-###75 Word Bio
+### 75 Word Bio
 
 
 ### Elevator Pitch
