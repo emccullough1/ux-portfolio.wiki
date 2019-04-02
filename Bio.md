@@ -1,4 +1,8 @@
-# 300 Word Bio
+![](https://github.com/emccullough1/ux-portfolio/blob/master/me.jpeg?raw=true)
+
+#Emily McCullough
+
+### 300 Word Bio
 * loves kids
 * crafty
 * creative
@@ -9,17 +13,17 @@
 * likes honest, respectful people
 *
 
-### Awards
+#### Awards
 * Central Washington B League Scholar-Athlete award
 * The Presidential Volunteer Service Award, Young Adult Gold
 * Deans list for 5 quarters? (probs doesn't matter)
 
 
 
-# 150 Word Bio
+### 150 Word Bio
 
 
-# 75 Word Bio
+###75 Word Bio
 
 
-# Elevator Pitch
+### Elevator Pitch
