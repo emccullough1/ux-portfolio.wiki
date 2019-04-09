@@ -1,4 +1,4 @@
-![](https://github.com/emccullough1/ux-portfolio/blob/master/me.jpeg?raw=true)
+![](https://github.com/emccullough1/ux-portfolio/blob/master/me.jpeg?raw=tr ue)
 
 # Emily McCullough
 
