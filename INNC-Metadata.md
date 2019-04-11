@@ -2,15 +2,23 @@
 
 ## ????
 
+### Company/Client Name
 Amy Holly and Autumn Eckenrod, INNC
 
+### Project Timeframe
 January-March 2019
 
-major task and responsibilities?
+### major task and responsibilities
+It was just me, so...
 
+### Platforms
 the web
 
-tools: paper, Sketch, Figma, Invision
+## Tools 
+* paper
+* Sketch
+* Figma
+* Invision
 
 ### Team Members and Collaborators
 Emily McCullough
