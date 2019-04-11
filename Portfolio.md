@@ -1,5 +1,5 @@
 ## Overview
-What is this? Why does this exist? What are the goals? Who are you? (basically your bio, should be short, kinda the intro)
+What is this? Why does this exist? What are the goals? Who are you? (basically, your bio, should be short, kinda the intro)
 
 ## Definition: (how do you define a project?)
 * Be consistent
@@ -22,7 +22,7 @@ What is this? Why does this exist? What are the goals? Who are you? (basically y
 * Buttons project
 * Login and Registration 
 * App store redesign
-* Responsive Web Design
+* EWU VCD website redesign
 * Pub Redesign/ Audit
 * Toy/Game
 * INNC
