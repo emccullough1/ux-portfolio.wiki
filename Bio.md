@@ -15,8 +15,8 @@
 #### Awards
 * Central Washington B League Scholar-Athlete award
 * The Presidential Volunteer Service Award, Young Adult Gold
-* Deans list for 5 quarters? (probs doesn't matter)
 
+I am an Accounting major with a certification in user experience design. 
 
 
 ### 150 Word Bio
