@@ -23,11 +23,11 @@ What is this? Why does this exist? What are the goals? Who are you? (basically, 
 * Login and Registration 
 * App store redesign
 * EWU VCD website redesign
-* Pub Redesign/ Audit
+* **Pub Redesign/ Audit**
 * Toy/Game
-* INNC
+* **INNC**
 * Bespoke Dashboard Design
-* Web portfolio
+* **Web portfolio**
 * Writing
 * Google Doodle
 
