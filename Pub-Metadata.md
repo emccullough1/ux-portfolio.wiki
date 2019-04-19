@@ -1,6 +1,6 @@
-## Inland Northwest Nature Connection
+## Pub Redesign/ Audit
 
-## ????
+## short descriptor
 
 ### Company/Client Name
 none
