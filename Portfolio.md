@@ -26,8 +26,8 @@ What is this? Why does this exist? What are the goals? Who are you? (basically, 
 * **Pub Redesign/ Audit**
 * Toy/Game
 * **INNC**
-* Bespoke Dashboard Design
-* **Web portfolio**
+* **Bespoke Dashboard Design**
+* Web portfolio
 * Writing
 * Google Doodle
 
