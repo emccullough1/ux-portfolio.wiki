@@ -23,5 +23,12 @@ the web
 ### Team Members and Collaborators
 Emily McCullough
 
+# Process
+
+## Objective
+
+## Issues
+
+## Solution
 
 [Current Version](https://projects.invisionapp.com/d/main#/console/16968100/351750739/preview)
