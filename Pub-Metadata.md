@@ -3,7 +3,7 @@
 ## short descriptor
 
 ### Company/Client Name
-none
+Eastern Washington University
 
 ### Project Timeframe
 January-March 2019
