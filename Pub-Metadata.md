@@ -32,6 +32,10 @@ To redesign the PUB's Union Market check-out stand for a better flow, less confu
 ## Gathering information
 At this time I worked at the Union Market, so I was able to interview multiple cashiers from there who had been working from around 3 weeks to over 10 years. I also had previous experience working at a grocery store which prioritized being able to check out large amounts of items very quickly. Additionally, I spent several hours observing the lines and seeing what reoccurring things either the cashiers or customers struggled with.
 
+![Counter](https://s3.invisionapp-cdn.com/storage.invisionapp.com/boards/files/188091778.jpg?x-amz-meta-iv=1&x-amz-meta-ck=fa23442b695d3c202c0fa06a03d5301c&AWSAccessKeyId=AKIAJFUMDU3L6GTLUDYA&Expires=1559347200&Signature=7OdiZGwZAuOFuaRWSWbN%2BfQNfxQ%3D)
+
+![](https://s3.invisionapp-cdn.com/storage.invisionapp.com/boards/files/188091779.jpg?x-amz-meta-iv=1&x-amz-meta-ck=fa23442b695d3c202c0fa06a03d5301c&AWSAccessKeyId=AKIAJFUMDU3L6GTLUDYA&Expires=1559347200&Signature=RhBKks9xMh%2BCyg6pdNb5%2Fcv0r%2FE%3D)
+
 ## Issues
 The biggest issue was that these check-out stands were used for buffet items that had to be weighed, and anything from 1 to 50ish items. It couldn't be set up like a normal grocery store check out because cashiers were deterred from touching the buffet food for sanitary reasons. Additionally, the stands were too wide, making the majority of cashiers have to really reach for items, which can cause a lot of strain on shoulders over the course of a 5 -8 hour shift. The scale was in an awkward spot, and the card reader was on the far side of it. The majority of costumers put their items right next to it, out of the cashiers reach.
 
