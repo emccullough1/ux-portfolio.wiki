@@ -49,5 +49,10 @@ Additional issues
 ## Solution
 This is my first prototype. I reduced the width to 26", which made items easily reachable by both customer and cashier. I changed out the separate bar-code scanner and scale to a combined, in counter one. The cashier drawer was inserted into the stand, and the bagging unit was made flush with the counter. These changes were mainly to reduce stress injuries to the cashier. The card scanner is on the side of the monitor, without the additional one. 
 
+![](https://s3.invisionapp-cdn.com/storage.invisionapp.com/boards/files/188059819.png?x-amz-meta-iv=1&x-amz-meta-ck=fa23442b695d3c202c0fa06a03d5301c&AWSAccessKeyId=AKIAJFUMDU3L6GTLUDYA&Expires=1559347200&Signature=zS24iyCLq3vBTMhQXaugSauobPo%3D)
+
+![](https://thumbnail.invisionapp.com/resize?location=https%3A%2F%2Fs3%2Einvisionapp%2Dcdn%2Ecom%2Fstorage%2Einvisionapp%2Ecom%2Fboards%2Ffiles%2F188266247%2Ejpg%3Fx%2Damz%2Dmeta%2Div%3D2%26x%2Damz%2Dmeta%2Dck%3Dfa23442b695d3c202c0fa06a03d5301c%26AWSAccessKeyId%3DAKIAJFUMDU3L6GTLUDYA%26Expires%3D1559347200%26Signature%3DRXhVI4s6ff9prkRokjfGMnP98NE%253D&width=1800)
+
+![](https://thumbnail.invisionapp.com/resize?location=https%3A%2F%2Fs3%2Einvisionapp%2Dcdn%2Ecom%2Fstorage%2Einvisionapp%2Ecom%2Fboards%2Ffiles%2F188266303%2Ejpg%3Fx%2Damz%2Dmeta%2Div%3D1%26x%2Damz%2Dmeta%2Dck%3Dfa23442b695d3c202c0fa06a03d5301c%26AWSAccessKeyId%3DAKIAJFUMDU3L6GTLUDYA%26Expires%3D1559347200%26Signature%3Dqrh116a0vPSm5AvU4wh9Zz2ib7c%253D&width=1800)
 
 [Invision Board](https://projects.invisionapp.com/d/main#/projects/boards/6354248)
