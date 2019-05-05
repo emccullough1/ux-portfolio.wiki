@@ -1,6 +1,7 @@
 ## Pub Redesign/ Audit
 
-## short descriptor
+## Short Descriptor
+This was an exercise using the new PUB(Pence Union Building), finding at giving possible solutions to issues we saw.
 
 ### Company/Client Name
 Eastern Washington University
@@ -12,7 +13,7 @@ January-March 2019
 It was just me, so...
 
 ### Platforms
-???
+physical?
 
 ## Tools 
 * paper
@@ -21,7 +22,28 @@ It was just me, so...
 * Invision
 
 ### Team Members and Collaborators
-Emily McCullough
+Emily McCullough, Colin Manikoth(instructor)
+
+# Process
+
+## Objective
+To redesign the PUB's Union Market check-out stand for a better flow, less confusion for the costumers, and less physical stress to the cashiers.
+
+## Gathering information
+At this time I worked at the Union Market, so I was able to interview multiple cashiers from there who had been working from around 3 weeks to over 10 years. I also had previous experience working at a grocery store which prioritized being able to check out large amounts of items very quickly. Additionally, I spent several hours observing the lines and seeing what reoccurring things either the cashiers or customers struggled with.
+
+## Issues
+The biggest issue was that these check-out stands were used for buffet items that had to be weighed, and anything from 1 to 50ish items. It couldn't be set up like a normal grocery store check out because cashiers were deterred from touching the buffet food for sanitary reasons. Additionally, the stands were too wide, making the majority of cashiers have to really reach for items, which can cause a lot of strain on shoulders over the course of a 5 -8 hour shift. The scale was in an awkward spot, and the card reader was on the far side of it. The majority of costumers put their items right next to it, out of the cashiers reach.
+
+Additional issues
+* customer confusion on what buffet items need to be weighed
+* bagging setup not being flush with the counter and bolted to the side
+* no drawers to store extra pens or receipt paper  
+* limited space to put bags for large orders.
+* cashier drawer at an awkward height and taking up a lot of room
+
+## Solution
+This is my first prototype. I reduced the width to 26", which made items easily reachable by both customer and cashier. I changed out the separate bar-code scanner and scale to a combined, in counter one. The cashier drawer was inserted into the stand, and the bagging unit was made flush with the counter. These changes were mainly to reduce stress injuries to the cashier. The card scanner is on the side of the monitor, without the additional one. 
 
 
-[Current Version](https://projects.invisionapp.com/d/main#/console/16968100/351750739/preview)
+[Invision Board](https://projects.invisionapp.com/d/main#/projects/boards/6354248)
