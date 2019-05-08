@@ -34,7 +34,7 @@ I looked at several different dashboards, but the majority were for work or busi
 
 
 ## Issues
-
+The majority of the items he wanted would not work on a screen with no interaction, so I had to cut those from the list.
 
 
 
