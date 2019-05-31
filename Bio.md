@@ -3,14 +3,8 @@
 # Emily McCullough
 
 ### 300 Word Bio
-* loves kids
-* crafty
-* creative
-* animals
-* volunteer(mission trips)
-* dance
-* music (piano, vocal)
-* likes honest, respectful people
+Emily has a genuine want to make peoples lives better. She values hard work, honesty, and respect for everyone. Outside of school and work she lives her life to give, as a recipient of the The Presidential Volunteer Service Award for over 300 hours of community service in a year(2017), she continues to give by spending Wednesday nights taking care of kids.
+
 
 #### Awards
 * Central Washington B League Scholar-Athlete award
