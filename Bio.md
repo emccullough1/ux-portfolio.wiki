@@ -26,3 +26,4 @@ Emily has a genuine want to make peoples lives better. She values hard work, hon
 
 
 ### Elevator Pitch
+Pasionate, Empathetic, Serving
