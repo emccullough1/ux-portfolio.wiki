@@ -28,7 +28,7 @@ Emily McCullough, Colin Manikoth(Instructor)
 # Process
 
 ## Objective
-To create a personalized dashboarddisplay for Chad Ohl that would work with a non touch-screen medium.
+To create a personalized dashboard display for Chad Ohl that would work with a non touch-screen medium.
 
 ## Gathering information
 I looked at several different dashboards, but the majority of them were for work or finance. I interviewed Chad several times, and got a long list of items that he believed would be very useful for him, such as color picker, unit converter, music display, and others.
