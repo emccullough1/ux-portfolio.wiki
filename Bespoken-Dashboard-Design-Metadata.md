@@ -31,7 +31,7 @@ Emily McCullough, Colin Manikoth(Instructor)
 To create a personalized dashboarddisplay for Chad Ohl that would work with a non touch-screen medium.
 
 ## Gathering information
-I looked at several different dashboards, but the majority were for work or business and this was a home-based one. I interviewed Chad several times, and got a long list of items that he believed would be very useful for him, such as color picker, unit converter, music display, and others.
+I looked at several different dashboards, but the majority of them were for work or finance. I interviewed Chad several times, and got a long list of items that he believed would be very useful for him, such as color picker, unit converter, music display, and others.
 
 
 ## Issues
