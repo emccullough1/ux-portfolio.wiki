@@ -1,6 +1,7 @@
 ## Bespoken Dashboard Design
 
 ## Summary
+This was an in-class exercise focused on creating a personalized dashboard for a fellow student. It was meant for a display, so there was no interaction possible.
 
 ### Company/Client Name
 Chad Ohl
