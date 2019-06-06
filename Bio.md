@@ -3,21 +3,13 @@
 # Emily McCullough
 
 ### 300 Word Bio
-Emily has a genuine want to make peoples lives better. She values hard work, honesty, and respect for everyone. Outside of school and work she lives her life to give, as a recipient of the The Presidential Volunteer Service Award for over 300 hours of community service in a year(2017), she continues to give by spending Wednesday nights taking care of kids.
+Emily McCullough is a current student at Eastern Washington University. Though majoring in accounting, she is also pursuing a certification in user experience design. She enjoys the challenge of problem solving, which is primarly what she brings to her UX projects. 
 
+Her interest in UX design started with a high-school coding class. Over the last year Emily has learned there is more to design than sitting behind a desk making wireframes. It is seeing real-life issues in her day-to-day life and trying to solve them. Functionality and usability is first in her book, looks come second.
 
-#### Awards
-* Central Washington B League Scholar-Athlete award
-* The Presidential Volunteer Service Award, Young Adult Gold
+Although still in school, Emily has worked on projects for several real-life clients. One of these was a website for Inland Northwest Nature Connection, a non-profit in Spokane. Additionally, she created a prototype of a safer and more efficient check stand for the EWU PUB. First ideas are not always the best ideas, and process is as important as the final product.
 
-Who are you? What do you do? And why (your Principles) are key in UX career?
-
-Emily McCullough is a student at Eastern Washington University, majoring in Accounting with a certification in user experience design. Her interests in design are primarily focused on problem solving, and how to make a user's experience memorable for the right reasons.  
-
-Emily has worked with several
-
-Emily has a genuine want to make peoples lives better. She values hard work, honesty, and respect for everyone. Outside of school and work she lives her life to give, as a recipient of the The Presidential Volunteer Service Award for over 300 hours of community service in a year(2017), she continues to give by spending Wednesday nights taking care of kids.
-
+Emily has a genuine want to make people's lives better. She values hard work, honesty, and respect for everyone. Outside of school and work, she lives her life to give. As a recipient of the The Presidential Volunteer Service Award: for over 300 hours volunteer work, she continues to give by spending Wednesday nights taking care of kids.
 
 ### 150 Word Bio
 
