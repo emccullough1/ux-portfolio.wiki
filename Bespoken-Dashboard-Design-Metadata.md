@@ -40,6 +40,7 @@ The largest problem was figuring out what widgets to use, and how to use the spa
 
 
 ## Solution
+I chose the items that worked best in a display-only dashboard: weather, social media, music, etc. 
 
 [Invision Board](https://projects.invisionapp.com/boards/2E3SCOECA57/)
 
