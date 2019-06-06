@@ -35,7 +35,7 @@ I looked at several different dashboards, but the majority of them were for work
 
 
 ## Issues
-The majority of the items he wanted would not work on a screen with no interaction, so I had to cut those from the list.
+The largest problem was figuring out what widgets to use, and how to use the space effectively. The majority of the items Chad wanted would not work on a screen with no interaction, so I had to cut those from the list. Also, I struggled to create a cohesive design across the board, as can be seen in my first few dashboard prototypes.
 
 
 
