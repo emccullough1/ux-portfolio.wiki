@@ -41,6 +41,10 @@ I chose the items that worked best in a display-only dashboard: weather, social 
 I remove all of the extra text from the Instagram widget, and just displayed the photos. After viewing the second prototype, Chad asked for the budget widget to be a pie chart, so I changed that as well. Also, I made the text for the news widget larger
 
 
+![](https://s3.invisionapp-cdn.com/storage.invisionapp.com/boards/files/188985487.png?x-amz-meta-iv=1&x-amz-meta-ck=3bfd1f99b388b4bb3c98cb6e233c6d48&AWSAccessKeyId=AKIAJFUMDU3L6GTLUDYA&Expires=1561939200&Signature=8tz01ScI4C22RhH9Io%2BbxC%2FA7jY%3D)
+
+![](https://thumbnail.invisionapp.com/resize?location=https%3A%2F%2Fs3%2Einvisionapp%2Dcdn%2Ecom%2Fstorage%2Einvisionapp%2Ecom%2Fboards%2Ffiles%2F189566287%2Epng%3Fx%2Damz%2Dmeta%2Div%3D1%26x%2Damz%2Dmeta%2Dck%3D3bfd1f99b388b4bb3c98cb6e233c6d48%26AWSAccessKeyId%3DAKIAJFUMDU3L6GTLUDYA%26Expires%3D1561939200%26Signature%3Dlt9YD5rkLu8RZ6qA0GSHO%252BzwzJ4%253D&width=1800)
+
 [Invision Board](https://projects.invisionapp.com/boards/2E3SCOECA57/)
 
 [Current Version](https://invis.io/PKQYROPMQD6#/351753152_Desktop)
