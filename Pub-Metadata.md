@@ -1,8 +1,5 @@
 ## Pub Redesign/ Audit
 
-## Short Descriptor
-This was an exercise using the new PUB(Pence Union Building), finding at giving possible solutions to issues we saw.
-
 ### Company/Client Name
 Eastern Washington University
 
@@ -13,7 +10,7 @@ January-March 2019
 It was just me, so...
 
 ### Platforms
-physical?
+physical
 
 ## Tools 
 * paper
@@ -22,7 +19,7 @@ physical?
 * Invision
 
 ### Team Members and Collaborators
-Emily McCullough, Colin Manikoth(instructor)
+Emily McCullough
 
 # Process
 
@@ -42,7 +39,7 @@ The biggest issue was that these check-out stands were used for buffet items tha
 there was no storage, and the register drawer was taking up a lot of room
 
 ## Solution
-This is my first prototype. I reduced the width to 26", which made items easily reachable by both customer and cashier. I changed out the separate bar-code scanner and scale to a combined, in counter one. The cashier drawer was inserted into the stand, and the bagging unit was made flush with the counter. These changes were mainly to reduce stress injuries to the cashier. The card scanner is on the side of the monitor, without the additional one. 
+This is my first prototype. I reduced the width to 26", which made items easily reachable by both customer and cashier. I changed out the separate bar-code scanner and scale to a combined, in counter one. The cashier drawer was  inserted into the stand, and the bagging unit was made flush with the counter. These changes were mainly to reduce stress injuries to the cashier. The card scanner is on the side of the monitor, instead of as a separate unit.
 
 ![](https://s3.invisionapp-cdn.com/storage.invisionapp.com/boards/files/188059819.png?x-amz-meta-iv=1&x-amz-meta-ck=fa23442b695d3c202c0fa06a03d5301c&AWSAccessKeyId=AKIAJFUMDU3L6GTLUDYA&Expires=1559347200&Signature=zS24iyCLq3vBTMhQXaugSauobPo%3D)
 
