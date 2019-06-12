@@ -32,10 +32,7 @@ For my first version of the website, I focused on the themes that came up the mo
 the center was to much to ask at this point, and they needed to gain a following, donors, and really show the community why a center was needed. This is why I prioritized the $500 dollar field-trip scholarships. They were small, easy to meet goals that could give quick results in the form of a post about that field trip.
 
 ## Photos
+[INNC V1](https://github.com/emccullough1/ux-portfolio/blob/master/innc.png?raw=true)
 
-![](https://github.com/emccullough1/ux-portfolio/blob/master/INNC%20V1.png?raw=true)
-
-![](https://github.com/emccullough1/ux-portfolio/blob/master/innc.png?raw=true)
-
-[Current Version](https://projects.invisionapp.com/d/main#/console/16968100/351750739/preview)
+[INNC V2](https://github.com/emccullough1/ux-portfolio/blob/master/INNC%20V1.png?raw=true)
 
